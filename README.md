@@ -10,7 +10,7 @@ Este repositorio representa la capa que usa el usuario final. Aqui no vive la lo
 
 El proyecto esta dividido en tres workspaces:
 
-1. `ProjectNetIa`
+1. [`ProjectNetIa`](https://github.com/kvinnxz/ProjectNetIa-main/tree/main)
    Backend de negocio en ASP.NET Core.
 2. `smartinventory-ai-core-main`
    Servicio conversacional en FastAPI, LangChain y LangGraph.
@@ -122,7 +122,7 @@ La API base se configura en [src/services/api.ts](./src/services/api.ts) y por d
 
 - `http://localhost:5083/api`
 
-Eso significa que, para probar este frontend correctamente, el backend `ProjectNetIa` debe estar corriendo.
+Eso significa que, para probar este frontend correctamente, el backend [`ProjectNetIa`](https://github.com/kvinnxz/ProjectNetIa-main/tree/main) debe estar corriendo.
 
 ## Relacion con el chatbot
 
